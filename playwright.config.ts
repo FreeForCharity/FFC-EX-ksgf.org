@@ -50,9 +50,10 @@ function findChromiumExecutable(): string | undefined {
 export default defineConfig({
   testDir: './tests',
   // The template specs were parked in _disabled_template_routes/ by the clone
-  // integration; this repo's E2E suite is the clone smoke test. Listing the
-  // parked names here matched nothing, so every shard passed with zero tests.
-  testMatch: ['clone-smoke.spec.ts'],
+  // integration; this repo's E2E suite is the clone smoke test plus the
+  // injected cookie notice. Listing the parked names here matched nothing, so
+  // every shard passed with zero tests.
+  testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts'],
   // Run tests in parallel for better performance
   fullyParallel: true,
   // Fail the build on CI if you accidentally left test.only in the source code
@@ -86,7 +87,7 @@ export default defineConfig({
     },
     {
       name: 'mobile-chrome',
-      testMatch: ['clone-smoke.spec.ts'],
+      testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts'],
       use: {
         ...devices['Pixel 5'],
         launchOptions: {
