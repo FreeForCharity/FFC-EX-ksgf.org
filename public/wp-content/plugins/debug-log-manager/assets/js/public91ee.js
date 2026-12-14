@@ -17,7 +17,7 @@
 		}
 
 		var xhr = new XMLHttpRequest();
-		xhr.open("POST.html", dlmVars.jsErrorLogging.url + "?action=" + dlmVars.jsErrorLogging.action );
+		xhr.open("POST", dlmVars.jsErrorLogging.url + "?action=" + dlmVars.jsErrorLogging.action );
 		xhr.setRequestHeader('Content-type', 'application/json');
 		xhr.send(JSON.stringify(data));
 		return false;
