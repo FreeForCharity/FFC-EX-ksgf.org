@@ -197,7 +197,8 @@ export const siteConfig: SiteConfig = {
     'Our mission is to empower and inspire underprivileged youth through mentorship and workshops by teaching life and survival skills and helping youth pivot out of poverty to prosperity.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
   donationUrl: 'https://givebutter.com/Sewgenius',
-  volunteerUrl: '',
+  volunteerUrl:
+    'https://docs.google.com/forms/d/e/1FAIpQLScUhwSoEY-BeEEKfAjzw5o7CjTOmjWUiFrFOxmWpabPCxx17A/viewform',
   description:
     'Our mission is to empower and inspire underprivileged youth through mentorship and workshops by teaching life and survival skills and helping youth pivot out of poverty to prosperity.',
   shortDescription:
@@ -214,7 +215,7 @@ export const siteConfig: SiteConfig = {
     { label: 'Facebook', href: 'https://www.facebook.com/Kidssewgeniusfoundationinc/' },
     { label: 'Instagram', href: 'https://www.instagram.com/kidssewgeniusfoundationinc/' },
   ],
-  ein: '',
+  ein: '85-0817377',
   phone: { display: '(706) 962-3451', tel: '17069623451' },
   addresses: [],
   taxStatusLabel: 'a US 501c3 Non Profit',
@@ -234,7 +235,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['volunteerUrl', 'ein', 'address', 'guidestar'],
+  pending: ['address', 'guidestar'],
 }
 
 function configuredBasePath(): string {
