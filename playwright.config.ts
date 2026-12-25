@@ -53,7 +53,7 @@ export default defineConfig({
   // integration; this repo's E2E suite is the clone smoke test plus the
   // injected cookie notice. Listing the parked names here matched nothing, so
   // every shard passed with zero tests.
-  testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts'],
+  testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts', 'copy-fixes.spec.ts'],
   // Run tests in parallel for better performance
   fullyParallel: true,
   // Fail the build on CI if you accidentally left test.only in the source code
@@ -87,7 +87,7 @@ export default defineConfig({
     },
     {
       name: 'mobile-chrome',
-      testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts'],
+      testMatch: ['clone-smoke.spec.ts', 'cookie-notice.spec.ts', 'copy-fixes.spec.ts'],
       use: {
         ...devices['Pixel 5'],
         launchOptions: {
